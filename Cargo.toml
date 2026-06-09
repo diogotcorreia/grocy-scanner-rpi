@@ -1,0 +1,7 @@
+[package]
+name = "grocy-scanner-rpi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+barcode-scanner = "0.1.0"
